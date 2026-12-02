@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:55:40Z",
+  "generatedAt": "2026-12-02T01:56:56Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -9,12 +9,26 @@
   "counts": {
     "ambiguous": 8,
     "confirmed": 133,
-    "proprietary": 121,
-    "total": 294,
+    "proprietary": 122,
+    "total": 295,
     "unresolved": 15,
     "validated": 17
   },
   "entries": [
+    {
+      "bedrockModelId": "amazon.ergo-1.0",
+      "catalog": "foundation-model",
+      "provider": "Amazon",
+      "modelName": "Ergo 1.0",
+      "confidence": "proprietary",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "closed-weight provider (EULA ./model-card-amazon-ergo-1-0-license.html)"
+    },
     {
       "bedrockModelId": "amazon.nova-2-5-sonic",
       "catalog": "foundation-model",
@@ -2341,7 +2355,7 @@
       "bedrockModelId": "huggingface-llm-apertus-8b-instruct-2509",
       "catalog": "marketplace",
       "provider": "swiss-ai",
-      "modelName": "Apertus 8B Instruct 2509",
+      "modelName": "Apertus-8B-Instruct-2509",
       "hfId": "swiss-ai/Apertus-8B-Instruct-2509",
       "hfUrl": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509",
       "confidence": "confirmed",
