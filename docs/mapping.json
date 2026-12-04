@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:53:28Z",
+  "generatedAt": "2026-12-04T14:38:35Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -8,8 +8,8 @@
   ],
   "counts": {
     "ambiguous": 8,
-    "confirmed": 133,
-    "proprietary": 122,
+    "confirmed": 134,
+    "proprietary": 121,
     "total": 295,
     "unresolved": 15,
     "validated": 17
@@ -20,14 +20,16 @@
       "catalog": "foundation-model",
       "provider": "Amazon",
       "modelName": "Ergo 1.0",
-      "confidence": "proprietary",
+      "hfId": "Amazon-FMR/Ergo",
+      "hfUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "confidence": "confirmed",
       "regions": [
         "us-east-1",
         "us-east-2",
         "us-west-1",
         "us-west-2"
       ],
-      "evidence": "closed-weight provider (EULA ./model-card-amazon-ergo-1-0-license.html)"
+      "evidence": "model card EULA link: https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
       "bedrockModelId": "amazon.nova-2-5-sonic",
