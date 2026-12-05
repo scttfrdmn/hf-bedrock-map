@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:38:35Z",
+  "generatedAt": "2026-12-05T15:28:49Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -8,9 +8,9 @@
   ],
   "counts": {
     "ambiguous": 8,
-    "confirmed": 134,
+    "confirmed": 135,
     "proprietary": 121,
-    "total": 295,
+    "total": 296,
     "unresolved": 15,
     "validated": 17
   },
@@ -1936,6 +1936,22 @@
       "catalog": "foundation-model",
       "provider": "Z.AI",
       "modelName": "GLM 5.3",
+      "hfId": "zai-org/GLM-5.3",
+      "hfUrl": "https://huggingface.co/zai-org/GLM-5.3",
+      "confidence": "confirmed",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "model card EULA link: https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE"
+    },
+    {
+      "bedrockModelId": "zai.glm-5.4",
+      "catalog": "foundation-model",
+      "provider": "Z.AI",
+      "modelName": "GLM 5.4",
       "hfId": "zai-org/GLM-5.3",
       "hfUrl": "https://huggingface.co/zai-org/GLM-5.3",
       "confidence": "confirmed",

@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generatedAt": "2026-12-04T14:38:35Z",
+  "generatedAt": "2026-12-05T15:28:49Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -3063,6 +3063,17 @@
       "bedrock": [
         {
           "modelId": "zai.glm-5.3",
+          "catalog": "foundation-model",
+          "confidence": "confirmed",
+          "regions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
+        },
+        {
+          "modelId": "zai.glm-5.4",
           "catalog": "foundation-model",
           "confidence": "confirmed",
           "regions": [
