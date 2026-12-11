@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:19:51Z",
+  "generatedAt": "2026-12-11T23:11:59Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -10,8 +10,8 @@
     "ambiguous": 8,
     "confirmed": 135,
     "proprietary": 121,
-    "total": 296,
-    "unresolved": 15,
+    "total": 297,
+    "unresolved": 16,
     "validated": 17
   },
   "entries": [
@@ -1397,6 +1397,20 @@
       "catalog": "foundation-model",
       "provider": "OpenAI",
       "modelName": "GPT-6.2 Sol",
+      "confidence": "unresolved",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "no HF repo found under openai matching modelId"
+    },
+    {
+      "bedrockModelId": "openai.gpt-6.3-astra",
+      "catalog": "foundation-model",
+      "provider": "OpenAI",
+      "modelName": "GPT-6.3 Astra",
       "confidence": "unresolved",
       "regions": [
         "us-east-1",
