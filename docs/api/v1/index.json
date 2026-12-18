@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generatedAt": "2026-12-17T12:46:37Z",
+  "generatedAt": "2026-12-18T12:26:18Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -314,7 +314,6 @@
       "regions": [
         "us-east-1",
         "us-east-2",
-        "us-west-1",
         "us-west-2"
       ],
       "bedrock": [
@@ -325,7 +324,6 @@
           "regions": [
             "us-east-1",
             "us-east-2",
-            "us-west-1",
             "us-west-2"
           ]
         }
@@ -2583,7 +2581,6 @@
       "regions": [
         "us-east-1",
         "us-east-2",
-        "us-west-1",
         "us-west-2"
       ],
       "bedrock": [
@@ -2594,7 +2591,6 @@
           "regions": [
             "us-east-1",
             "us-east-2",
-            "us-west-1",
             "us-west-2"
           ]
         }
@@ -2971,7 +2967,6 @@
       "regions": [
         "us-east-1",
         "us-east-2",
-        "us-west-1",
         "us-west-2"
       ],
       "bedrock": [
@@ -2982,7 +2977,6 @@
           "regions": [
             "us-east-1",
             "us-east-2",
-            "us-west-1",
             "us-west-2"
           ]
         }
