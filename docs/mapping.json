@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:50:37Z",
+  "generatedAt": "2026-12-22T13:49:22Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -9,8 +9,8 @@
   "counts": {
     "ambiguous": 8,
     "confirmed": 135,
-    "proprietary": 121,
-    "total": 297,
+    "proprietary": 123,
+    "total": 299,
     "unresolved": 16,
     "validated": 17
   },
@@ -461,6 +461,20 @@
       "evidence": "closed-weight provider (EULA https://aws.amazon.com/legal/bedrock/third-party-models/)"
     },
     {
+      "bedrockModelId": "anthropic.claude-opus-5-6",
+      "catalog": "foundation-model",
+      "provider": "Anthropic",
+      "modelName": "Claude Opus 5.6",
+      "confidence": "proprietary",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "closed-weight provider (EULA https://aws.amazon.com/legal/bedrock/third-party-models/)"
+    },
+    {
       "bedrockModelId": "anthropic.claude-sonnet-4-5-20250929-v1:0",
       "catalog": "foundation-model",
       "provider": "Anthropic",
@@ -507,6 +521,20 @@
       "catalog": "foundation-model",
       "provider": "Anthropic",
       "modelName": "Claude Sonnet 5.5",
+      "confidence": "proprietary",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "closed-weight provider (EULA https://aws.amazon.com/legal/bedrock/third-party-models/)"
+    },
+    {
+      "bedrockModelId": "anthropic.claude-sonnet-5-6",
+      "catalog": "foundation-model",
+      "provider": "Anthropic",
+      "modelName": "Claude Sonnet 5.6",
       "confidence": "proprietary",
       "regions": [
         "us-east-1",
