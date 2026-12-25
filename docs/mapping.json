@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:38:55Z",
+  "generatedAt": "2026-12-25T13:29:22Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -9,8 +9,8 @@
   "counts": {
     "ambiguous": 8,
     "confirmed": 135,
-    "proprietary": 123,
-    "total": 299,
+    "proprietary": 122,
+    "total": 298,
     "unresolved": 16,
     "validated": 17
   },
@@ -1806,17 +1806,6 @@
         "us-east-1",
         "us-east-2",
         "us-west-2"
-      ],
-      "evidence": "closed-weight provider (EULA https://aws.amazon.com/legal/bedrock/third-party-models/)"
-    },
-    {
-      "bedrockModelId": "twelvelabs.marengo-embed-2-7-v1:0",
-      "catalog": "foundation-model",
-      "provider": "TwelveLabs",
-      "modelName": "Marengo Embed v2.7",
-      "confidence": "proprietary",
-      "regions": [
-        "us-east-1"
       ],
       "evidence": "closed-weight provider (EULA https://aws.amazon.com/legal/bedrock/third-party-models/)"
     },
