@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:14:25Z",
+  "generatedAt": "2027-01-01T14:48:36Z",
   "regions": [
     "us-east-1",
     "us-east-2",
@@ -8,9 +8,9 @@
   ],
   "counts": {
     "ambiguous": 8,
-    "confirmed": 135,
+    "confirmed": 136,
     "proprietary": 122,
-    "total": 298,
+    "total": 299,
     "unresolved": 16,
     "validated": 17
   },
@@ -1215,6 +1215,22 @@
       "evidence": "model card EULA link: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/LICENSE"
     },
     {
+      "bedrockModelId": "moonshotai.kimi-k3.2-flash",
+      "catalog": "foundation-model",
+      "provider": "Moonshot AI",
+      "modelName": "Kimi K3.2 Flash",
+      "hfId": "moonshotai/Kimi-K3.2-Flash",
+      "hfUrl": "https://huggingface.co/moonshotai/Kimi-K3.2-Flash",
+      "confidence": "confirmed",
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "evidence": "model card EULA link: https://huggingface.co/moonshotai/Kimi-K3.2-Flash"
+    },
+    {
       "bedrockModelId": "nvidia.nemotron-nano-12b-v2",
       "catalog": "foundation-model",
       "provider": "NVIDIA",
@@ -1983,8 +1999,8 @@
       "catalog": "foundation-model",
       "provider": "Z.AI",
       "modelName": "GLM 5.4",
-      "hfId": "zai-org/GLM-5.3",
-      "hfUrl": "https://huggingface.co/zai-org/GLM-5.3",
+      "hfId": "zai-org/GLM-5.4",
+      "hfUrl": "https://huggingface.co/zai-org/GLM-5.4",
       "confidence": "confirmed",
       "regions": [
         "us-east-1",
@@ -1992,7 +2008,7 @@
         "us-west-1",
         "us-west-2"
       ],
-      "evidence": "model card EULA link: https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE"
+      "evidence": "model card EULA link: https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
     },
     {
       "bedrockModelId": "arcee-lite",
